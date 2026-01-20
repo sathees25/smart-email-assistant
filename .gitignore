@@ -1,0 +1,26 @@
+# ======================
+# Backend (Spring Boot)
+# ======================
+/email-writer-sb/**/target/
+*.log
+
+# ======================
+# Frontend
+# ======================
+/frontend/**/node_modules/
+dist/
+build/
+
+# ======================
+# IDE files
+# ======================
+.idea/
+.vscode/
+*.iml
+
+# ======================
+# Environment / Secrets
+# ======================
+.env
+application.properties
+application.yml
